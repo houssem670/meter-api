@@ -1,4 +1,4 @@
-# Melko Meter API — test technique Cloud Engineering
+# Melko Meter API 
 
 Petite API REST (FastAPI) de relevés de compteurs, **conteneurisée, testée en CI et déployée sur Kubernetes (kind)**.
 
